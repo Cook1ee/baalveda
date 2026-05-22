@@ -94,4 +94,14 @@
     .nav-toggle[aria-expanded="true"] span:nth-child(3) {
         transform: translateY(-7.5px) rotate(-45deg);
     }
+
+    /* Doctor Grid Mobile */
+    .doctors-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .doctor-image {
+        height: 320px;
+    }
 }
