@@ -411,7 +411,8 @@ section {
     height: min(560px, 72vh);
     border-radius: 32px;
     object-fit: cover;
-    object-position: center top;
+    object-position: 70% center;
+    transform: scale(1.08);
     border: none;
     box-shadow: var(--shadow-lg);
     -webkit-mask-image: radial-gradient(circle at 52% 42%, #000 62%, rgba(0, 0, 0, 0.3) 82%, transparent 100%);
@@ -949,6 +950,93 @@ border-radius:18px;
 text-align:center;
 }
 
+/* Magazine Feature Section */
+.magazine-feature {
+    background: linear-gradient(180deg, rgba(239, 74, 100, 0.08), rgba(26, 47, 127, 0.05));
+    padding: 3rem 0;
+    position: relative;
+}
+
+.magazine-feature h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: var(--brand-dark);
+}
+
+.magazine-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.magazine-image {
+    display: flex;
+    justify-content: center;
+}
+
+.magazine-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+    transition: transform 0.3s ease;
+}
+
+.magazine-image img:hover {
+    transform: translateY(-8px);
+}
+
+.magazine-text h3 {
+    font-size: 1.8rem;
+    color: var(--brand-dark);
+    margin-bottom: 0.5rem;
+}
+
+.award-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--brand), #ff6b7a);
+    color: white;
+    padding: 0.5rem 1.2rem;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.magazine-text p {
+    color: var(--muted);
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+.magazine-text p strong {
+    color: var(--text);
+}
+
+.magazine-text ul {
+    list-style: none;
+    margin-top: 1rem;
+    padding-left: 0;
+}
+
+.magazine-text ul li {
+    padding-left: 1.5rem;
+    margin-bottom: 0.8rem;
+    position: relative;
+    color: var(--muted);
+}
+
+.magazine-text ul li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--brand);
+    font-weight: 700;
+}
+
 @media(max-width:768px){
 
 .journey-banner{
@@ -957,6 +1045,19 @@ grid-template-columns:1fr;
 
 .steps{
 grid-template-columns:1fr;
+}
+
+.magazine-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.magazine-feature h2 {
+    font-size: 1.5rem;
+}
+
+.magazine-text h3 {
+    font-size: 1.4rem;
 }
 
 }
