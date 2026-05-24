@@ -1041,6 +1041,12 @@ text-align:center;
 
 .journey-banner{
 grid-template-columns:1fr;
+flex-direction: column !important;
+gap: 0 !important;
+}
+
+.journey-banner > div:last-child {
+padding: 30px 20px !important;
 }
 
 .steps{
